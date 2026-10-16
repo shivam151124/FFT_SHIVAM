@@ -1,32 +1,449 @@
-<html>
-    <head>
-        <title>Vasudeva Special</title>
-        <style>
-            img{
-                width: 200px;
-                margin-left: 650px;
-            
-                animation: krishn 1s ease alternate infinite;
-            }
-            @keyframes krishn {
-                       from {
-                        transform: scale(0);
-                       }
-                       to{
-                        transform: scale(300px);
-                       }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Happy Janmashtami</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Georgia, serif;
+
+            background: linear-gradient(
+                135deg,
+                #160b32,
+                #32145c,
+                #0d0820
+            );
+
+            overflow: hidden;
+        }
+
+       
+
+        .star {
+            position: absolute;
+            color: #ffd700;
+            font-size: 20px;
+
+            animation: twinkle 2s ease-in-out infinite alternate;
+        }
+
+        .star:nth-child(1) {
+            top: 10%;
+            left: 15%;
+        }
+
+        .star:nth-child(2) {
+            top: 20%;
+            right: 15%;
+            animation-delay: .5s;
+        }
+
+        .star:nth-child(3) {
+            bottom: 20%;
+            left: 10%;
+            animation-delay: 1s;
+        }
+
+        .star:nth-child(4) {
+            bottom: 15%;
+            right: 12%;
+            animation-delay: 1.5s;
+        }
+
+        @keyframes twinkle {
+            from {
+                opacity: .3;
+                transform: scale(.7);
             }
-            /* img:hover{
-                transform: scale(1.7);
-            } */
-            h1{
-                text-align: center;
+
+            to {
+                opacity: 1;
+                transform: scale(1.3);
             }
-        </style>
-    </head>
-    <body>
-        <h1>Vasudeva Special</h1>
-        <img src="krishn.jpg" alt="Krishna">
-    </body>
+        }
+
+        
+
+        .card {
+            position: relative;
+
+            width: 700px;
+            min-height: 600px;
+
+            padding: 35px;
+
+            text-align: center;
+
+            border: 2px solid #ffd700;
+            border-radius: 30px;
+
+            background: rgba(255, 255, 255, 0.08);
+
+            backdrop-filter: blur(12px);
+
+            box-shadow:
+                0 0 20px #ffd700,
+                0 0 50px rgba(255, 174, 0, .4);
+
+            transition:
+                transform .5s ease,
+                box-shadow .5s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+
+            box-shadow:
+                0 0 30px #ffd700,
+                0 0 80px rgba(255, 174, 0, .7);
+        }
+
+       
+
+        .small-title {
+            color: #ffd700;
+            font-size: 22px;
+            letter-spacing: 4px;
+
+            animation: fadeDown 1.5s ease;
+        }
+
+        h1 {
+            margin-top: 10px;
+
+            color: #fff;
+
+            font-size: 55px;
+
+            text-shadow:
+                0 0 10px #ffd700,
+                0 0 25px #ff8c00;
+
+            animation: titleGlow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes titleGlow {
+            from {
+                text-shadow:
+                    0 0 8px #ffd700;
+            }
+
+            to {
+                text-shadow:
+                    0 0 15px #ffd700,
+                    0 0 35px #ff8c00;
+            }
+        }
+
+      
+        .krishna-img {
+            width: 230px;
+            height: 230px;
+
+            object-fit: cover;
+
+            margin: 20px auto;
+
+            display: block;
+
+            border-radius: 50%;
+
+            border: 5px solid #ffd700;
+
+            box-shadow:
+                0 0 20px #ffd700,
+                0 0 50px #ff8c00;
+
+            animation:
+                krishnaFloat 3s ease-in-out infinite,
+                appear 1.5s ease;
+
+            transition:
+                transform .5s ease,
+                box-shadow .5s ease;
+        }
+
+        .krishna-img:hover {
+            transform: scale(1.15) rotate(3deg);
+
+            box-shadow:
+                0 0 30px #ffd700,
+                0 0 70px #ff8c00;
+        }
+
+        @keyframes krishnaFloat {
+
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: scale(0);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+     
+
+        .message {
+            color: #fff;
+            font-size: 21px;
+
+            line-height: 1.6;
+
+            margin: 10px auto;
+
+            max-width: 580px;
+
+            animation: fadeUp 2s ease;
+        }
+
+        .message span {
+            color: #ffd700;
+            font-weight: bold;
+
+            transition: color .3s ease;
+        }
+
+        .message span:hover {
+            color: #ff9d00;
+        }
+
+
+        .wish-btn {
+
+            display: inline-block;
+
+            margin-top: 15px;
+
+            padding: 14px 35px;
+
+            border: 2px solid #ffd700;
+            border-radius: 30px;
+
+            color: #ffd700;
+
+            text-decoration: none;
+
+            font-size: 18px;
+            font-weight: bold;
+
+            transition:
+                background .4s ease,
+                color .4s ease,
+                transform .4s ease,
+                box-shadow .4s ease;
+        }
+
+        .wish-btn:hover {
+
+            background: #ffd700;
+            color: #32145c;
+
+            transform: scale(1.1);
+
+            box-shadow:
+                0 0 20px #ffd700;
+        }
+
+
+        @keyframes fadeDown {
+
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeUp {
+
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .feather {
+            position: absolute;
+
+            top: 20px;
+            right: 35px;
+
+            font-size: 45px;
+
+            animation:
+                featherMove 3s ease-in-out infinite;
+        }
+
+        @keyframes featherMove {
+
+            0%, 100% {
+                transform: rotate(-10deg);
+            }
+
+            50% {
+                transform: rotate(10deg) translateY(-5px);
+            }
+        }
+
+        .diya {
+            position: absolute;
+
+            bottom: 20px;
+
+            font-size: 35px;
+
+            animation: diyaGlow 1.5s ease-in-out infinite alternate;
+        }
+
+        .diya.left {
+            left: 35px;
+        }
+
+        .diya.right {
+            right: 35px;
+        }
+
+        @keyframes diyaGlow {
+
+            from {
+                filter: drop-shadow(0 0 3px orange);
+                transform: scale(.9);
+            }
+
+            to {
+                filter: drop-shadow(0 0 15px gold);
+                transform: scale(1.15);
+            }
+        }
+
+        @media (max-width: 750px) {
+
+            .card {
+                width: 90%;
+                min-height: auto;
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+
+            .small-title {
+                font-size: 16px;
+            }
+
+            .krishna-img {
+                width: 190px;
+                height: 190px;
+            }
+
+            .message {
+                font-size: 17px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+   
+
+    <div class="star">✦</div>
+    <div class="star">✦</div>
+    <div class="star">✦</div>
+    <div class="star">✦</div>
+
+
+   
+
+    <div class="card">
+
+        <div class="feather">🦚</div>
+
+        <div class="small-title">
+            🪷 A Divine Celebration 🪷
+        </div>
+
+        <h1>
+            Happy Janmashtami
+        </h1>
+
+        <img
+            src="krishn.jpg"
+            alt="Lord Krishna"
+            class="krishna-img"
+        >
+
+        <p class="message">
+
+            🦚 <span>Happy Birthday, Lord Krishn!</span> 🦚
+
+            <br>
+
+            May the divine blessings of
+            <span>Shri Krishn</span>
+            fill your life with love,
+            happiness, peace and prosperity.
+
+            <br>
+
+            💙 <b>Hare Krishn • Hare Krishn</b> 💙
+
+        </p>
+
+        <a href="#" class="wish-btn">
+            🪷 Jai Shri Krishn 🪷
+        </a>
+
+        <div class="diya left">🪔</div>
+        <div class="diya right">🪔</div>
+
+    </div>
+
+</body>
 </html>
+

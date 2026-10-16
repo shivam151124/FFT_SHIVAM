@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Result Dashboard</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+
+   
+    <div class="header">
+
+        <h1>
+            Interactive Student Result Dashboard
+        </h1>
+
+        <p>
+            Search, filter and view academic performance.
+        </p>
+
+    </div>
+
+
+    
+    <div class="cards">
+
+
+        <div class="card">
+
+            <small>Total Students</small>
+
+            <strong>
+                {{TOTAL_STUDENTS}}
+            </strong>
+
+        </div>
+
+
+        <div class="card">
+
+            <small>Passed</small>
+
+            <strong>
+                {{PASSED_STUDENTS}}
+            </strong>
+
+        </div>
+
+
+        <div class="card">
+
+            <small>Overall Average</small>
+
+            <strong>
+                {{AVERAGE}}%
+            </strong>
+
+        </div>
+
+
+        <div class="card">
+
+            <small>Top Student</small>
+
+            <strong>
+                {{TOP_STUDENT}}
+            </strong>
+
+        </div>
+
+    </div>
+
+
+   
+    <div class="panel">
+
+        <h2>
+            Search & Filter
+        </h2>
+
+
+        <form method="GET"
+              action="/"
+              class="filters">
+
+
+            <input
+                type="text"
+                name="q"
+                value="{{SEARCH_VALUE}}"
+                placeholder="Search by name or student ID"
+            >
+
+
+            <select name="status">
+
+                <option value="ALL">
+                    All Results
+                </option>
+
+                <option value="PASS">
+                    Pass
+                </option>
+
+                <option value="FAIL">
+                    Fail
+                </option>
+
+            </select>
+
+
+            <select name="grade">
+
+                <option value="ALL">
+                    All Grades
+                </option>
+
+                <option value="A+">
+                    Grade A+
+                </option>
+
+                <option value="A">
+                    Grade A
+                </option>
+
+                <option value="B">
+                    Grade B
+                </option>
+
+                <option value="C">
+                    Grade C
+                </option>
+
+                <option value="D">
+                    Grade D
+                </option>
+
+                <option value="F">
+                    Grade F
+                </option>
+
+            </select>
+
+
+            <button type="submit">
+                Apply Filter
+            </button>
+
+
+        </form>
+
+    </div>
+
+
+    
+
+    <div class="panel">
+
+        <h2>
+            Student Results
+        </h2>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Student</th>
+
+                        <th>Total</th>
+
+                        <th>Percentage</th>
+
+                        <th>Grade</th>
+
+                        <th>Result</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    {{ROWS}}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+
+        Interactive Student Result Dashboard
+        • Built with Node.js
+
+    </div>
+
+
+</div>
+
+</body>
+
+</html>

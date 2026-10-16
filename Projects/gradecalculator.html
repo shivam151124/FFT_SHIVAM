@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e8eef7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .calculator {
+            background: white;
+            padding: 25px;
+            width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #aaa;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .subject label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        #result {
+            text-align: center;
+            margin-top: 20px;
+            font-weight: bold;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="calculator">
+        <h2>Grade Calculator</h2>
+
+        <div class="grid">
+            <div class="subject">
+                <label>FFT</label>
+                <input type="number" id="fft" placeholder="Enter marks">
+            </div>
+
+            <div class="subject">
+                <label>ADS</label>
+                <input type="number" id="ads" placeholder="Enter marks">
+            </div>
+
+            <div class="subject">
+                <label>BAD</label>
+                <input type="number" id="bad" placeholder="Enter marks">
+            </div>
+
+            <div class="subject">
+                <label>PST</label>
+                <input type="number" id="pst" placeholder="Enter marks">
+            </div>
+
+            <div class="subject">
+                <label>CLS</label>
+                <input type="number" id="cls" placeholder="Enter marks">
+            </div>
+
+            <div class="subject">
+                <label>AUI</label>
+                <input type="number" id="aui" placeholder="Enter marks">
+            </div>
+
+            <div class="subject">
+                <label>DST</label>
+                <input type="number" id="dst" placeholder="Enter marks">
+            </div>
+        </div>
+
+        <button onclick="calculate()">Calculate Grade</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function calculate() {
+            let subjects = ["fft", "ads", "bad", "pst",
+                            "cls", "aui", "dst"];
+
+            let total = 0;
+
+            for (let subject of subjects) {
+                let marks = document.getElementById(subject).value;
+
+                if (marks === "" || marks < 0 || marks > 100) {
+                    document.getElementById("result").innerHTML =
+                        "Enter marks between 0 and 100";
+                    return;
+                }
+
+                total += Number(marks);
+            }
+
+            let percentage = total / 7;
+            let grade;
+
+            if (percentage >= 90) {
+                grade = "A+";
+            } else if (percentage >= 80) {
+                grade = "A";
+            } else if (percentage >= 70) {
+                grade = "B";
+            } else if (percentage >= 60) {
+                grade = "C";
+            } else if (percentage >= 40) {
+                grade = "D";
+            } else {
+                grade = "F (Fail)";
+            }
+
+            document.getElementById("result").innerHTML =
+                "Total Marks: " + total + " / 700<br>" +
+                "Percentage: " + percentage.toFixed(2) + "%<br>" +
+                "Grade: " + grade;
+        }
+    </script>
+
+</body>
+</html>

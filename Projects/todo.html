@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow</title>
+
+    <link rel="stylesheet" href="todo.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span>✓</span> TaskFlow
+        </div>
+
+
+        <button class="profile">
+            Shivam
+        </button>
+
+    </nav>
+
+
+    <main class="container">
+
+        <section class="header">
+
+            <div>
+
+                <p class="welcome">
+                    WELCOME BACK 👋
+                </p>
+
+                <h1>
+                    Stay focused.<br>
+                    Get things done.
+                </h1>
+
+                <p class="text">
+                    Organize your tasks, track your progress,
+                    and make every day productive.
+                </p>
+
+            </div>
+
+            <div class="date">
+                <div id="day"></div>
+                <span id="date"></span>
+            </div>
+
+        </section>
+
+
+        <section class="stats">
+
+            <div class="card">
+                <div class="icon blue">✓</div>
+
+                <div>
+                    <p>Total Tasks</p>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="icon orange">◷</div>
+
+                <div>
+                    <p>Pending</p>
+                    <h2 id="pendingTasks">0</h2>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="icon green">★</div>
+
+                <div>
+                    <p>Completed</p>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="icon purple">%</div>
+
+                <div>
+                    <p>Progress</p>
+                    <h2 id="progress">0%</h2>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="tasks">
+
+            <div class="taskHeader">
+
+                <div>
+                    <h2>My Tasks</h2>
+
+                    <p>
+                        Manage your daily tasks
+                    </p>
+                </div>
+
+                <button
+                    class="addBtn"
+                    onclick="openModal()">
+
+                    + Add New Task
+
+                </button>
+
+            </div>
+
+
+            <div class="toolbar">
+
+                <div class="filters">
+
+                    <button
+                        class="filter active"
+                        onclick="changeFilter('all', this)">
+                        All
+                    </button>
+
+                    <button
+                        class="filter"
+                        onclick="changeFilter('pending', this)">
+                        Pending
+                    </button>
+
+                    <button
+                        class="filter"
+                        onclick="changeFilter('completed', this)">
+                        Completed
+                    </button>
+
+                </div>
+
+                <button
+                    class="clearBtn"
+                    onclick="clearCompleted()">
+
+                    Clear Completed
+
+                </button>
+
+            </div>
+
+
+            <div id="taskList"></div>
+
+
+            <div class="progress">
+
+                <div class="progressText">
+
+                    <span>Today's Progress</span>
+
+                    <strong id="progressText">
+                        0%
+                    </strong>
+
+                </div>
+
+                <div class="progressBar">
+
+                    <div
+                        id="progressBar"
+                        class="progressFill">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <div id="modal" class="modal">
+
+        <div class="modalBox">
+
+            <div class="modalHeader">
+
+                <div>
+
+                    <h2>Add New Task</h2>
+
+                    <p>
+                        Create a task and stay organized.
+                    </p>
+
+                </div>
+
+                <button
+                    class="closeBtn"
+                    onclick="closeModal()">
+
+                    ×
+
+                </button>
+
+            </div>
+
+
+            <label>Task Name</label>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task...">
+
+
+            <label>Priority</label>
+
+            <select id="priorityInput">
+
+                <option value="low">
+                    Low Priority
+                </option>
+
+                <option value="medium">
+                    Medium Priority
+                </option>
+
+                <option value="high">
+                    High Priority
+                </option>
+
+            </select>
+
+
+            <button
+                class="saveBtn"
+                onclick="addTask()">
+
+                Add Task
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -18,7 +18,7 @@
             margin: auto;
         }
 
-        /* ================= NAVBAR ================= */
+     
 
         header {
             background: #0f172a;
@@ -63,8 +63,7 @@
         }
 
 
-        /* ================= HERO ================= */
-
+        
         .hero {
             min-height: 600px;
 
@@ -138,7 +137,7 @@
         }
 
 
-        /* ================= COMMON ================= */
+       
 
         section {
             padding: 80px 0;
@@ -160,7 +159,6 @@
         }
 
 
-        /* ================= EVENT STATS ================= */
 
         .stats {
             background: white;
@@ -196,7 +194,7 @@
         }
 
 
-        /* ================= HIGHLIGHTS ================= */
+        
 
         .highlights {
             background: #f1f5f9;
@@ -237,7 +235,7 @@
         }
 
 
-        /* ================= EVENT DETAILS ================= */
+       
 
         .details {
             background: white;
@@ -275,8 +273,7 @@
         }
 
 
-        /* ================= EVENT CATEGORIES ================= */
-
+        
         .categories {
             background: #e0f2fe;
         }
@@ -314,7 +311,7 @@
         }
 
 
-        /* ================= SCHEDULE ================= */
+        
 
         .schedule {
             background: white;
@@ -351,8 +348,7 @@
         }
 
 
-        /* ================= SPEAKERS ================= */
-
+        
         .speakers {
             background: #f1f5f9;
         }
@@ -400,7 +396,7 @@
         }
 
 
-        /* ================= REGISTRATION ================= */
+        
 
         .registration {
             background: #e0f2fe;
@@ -467,7 +463,6 @@
         }
 
 
-        /* ================= CONTACT ================= */
 
         .contact {
             background: #0f172a;
@@ -513,7 +508,7 @@
         }
 
 
-        /* ================= FOOTER ================= */
+        
 
         footer {
             background: #020617;
@@ -527,7 +522,7 @@
         }
 
 
-        /* ================= ANIMATION ================= */
+        
 
         @keyframes fadeUp {
 
@@ -552,7 +547,7 @@
         }
 
 
-        /* ================= RESPONSIVE ================= */
+        
 
         @media(max-width:1000px) {
 

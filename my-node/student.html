@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>{{NAME}} - Result</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+
+    
+
+    <div class="header">
+
+        <h1>
+            Student Result
+        </h1>
+
+        <p>
+            {{NAME}} • {{ID}}
+        </p>
+
+    </div>
+
+
+    <a href="/" class="back">
+        ← Back to Dashboard
+    </a>
+
+
+    <div class="panel">
+
+
+      
+
+        <div class="student">
+
+
+            <div class="info">
+
+                <b>Student Name</b>
+
+                <br>
+
+                {{NAME}}
+
+            </div>
+
+
+            <div class="info">
+
+                <b>Student ID</b>
+
+                <br>
+
+                {{ID}}
+
+            </div>
+
+
+            <div class="info">
+
+                <b>Course</b>
+
+                <br>
+
+                {{COURSE}}
+
+            </div>
+
+
+            <div class="info">
+
+                <b>Semester</b>
+
+                <br>
+
+                {{SEMESTER}}
+
+            </div>
+
+
+        </div>
+
+
+       
+
+        <div class="marks">
+
+            <h2>
+                Subject-wise Marks
+            </h2>
+
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Subject</th>
+
+                        <th>Marks</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>Python</td>
+
+                        <td>{{PYTHON}}/100</td>
+
+                        <td>
+                            <span class="pass">
+                                PASS
+                            </span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>DBMS</td>
+
+                        <td>{{DBMS}}/100</td>
+
+                        <td>
+                            <span class="pass">
+                                PASS
+                            </span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>Web Technology</td>
+
+                        <td>{{WEB}}/100</td>
+
+                        <td>
+                            <span class="pass">
+                                PASS
+                            </span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>Mathematics</td>
+
+                        <td>{{MATHS}}/100</td>
+
+                        <td>
+                            <span class="pass">
+                                PASS
+                            </span>
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>ADS</td>
+
+                        <td>{{ADS}}/100</td>
+
+                        <td>
+                            <span class="pass">
+                                PASS
+                            </span>
+                        </td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="summary">
+
+            <b>Total:</b>
+            {{TOTAL}}/500
+
+            &nbsp; | &nbsp;
+
+            <b>Average:</b>
+            {{AVERAGE}}
+
+            &nbsp; | &nbsp;
+
+            <b>Percentage:</b>
+            {{PERCENTAGE}}%
+
+            &nbsp; | &nbsp;
+
+            <b>Grade:</b>
+            {{GRADE}}
+
+            &nbsp; | &nbsp;
+
+            <b>Result:</b>
+            {{STATUS}}
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer">
+
+        Interactive Student Result Dashboard
+        • Built with Node.js
+
+    </div>
+
+
+</div>
+
+</body>
+
+</html>

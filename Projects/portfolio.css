@@ -18,7 +18,7 @@
             margin: auto;
         }
 
-        /* ================= NAVBAR ================= */
+        
 
         header {
             background: #111827;
@@ -60,7 +60,7 @@
             color: #38bdf8;
         }
 
-        /* ================= HERO ================= */
+      
 
         .hero {
             min-height: 90vh;
@@ -165,7 +165,7 @@
             font-size: 70px;
         }
 
-        /* ================= COMMON ================= */
+        
 
         section {
             padding: 80px 0;
@@ -185,7 +185,7 @@
             color: #666;
         }
 
-        /* ================= ABOUT ================= */
+       
 
         .about-content {
             display: grid;
@@ -224,7 +224,7 @@
             color: #0284c7;
         }
 
-        /* ================= SKILLS ================= */
+        
 
         .skills {
             background: #e0f2fe;
@@ -259,8 +259,7 @@
             margin-bottom: 8px;
         }
 
-        /* ================= SERVICES ================= */
-
+        
         .service-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -284,7 +283,7 @@
             font-size: 45px;
         }
 
-        /* ================= EDUCATION ================= */
+        
 
         .education {
             background: #f1f5f9;
@@ -314,7 +313,7 @@
             font-weight: bold;
         }
 
-        /* ================= PROJECTS ================= */
+        
 
         .project-grid {
             display: grid;
@@ -368,7 +367,7 @@
             letter-spacing: 1px;
         }
 
-        /* ================= CONTACT ================= */
+        
 
         .contact {
             background: #e0f2fe;
@@ -432,7 +431,7 @@
             transform: translateY(-3px);
         }
 
-        /* ================= FOOTER ================= */
+        
 
         footer {
             background: #111827;
@@ -445,7 +444,7 @@
             color: #38bdf8;
         }
 
-        /* ================= ANIMATIONS ================= */
+        
 
         @keyframes slideLeft {
             from {
@@ -483,7 +482,7 @@
             }
         }
 
-        /* ================= RESPONSIVE DESIGN ================= */
+        
 
         @media (max-width: 900px) {
 

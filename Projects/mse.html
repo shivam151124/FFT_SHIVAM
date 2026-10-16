@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Front End Frameworks Exam</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 10px gray;
+        }
+
+        /* Q1 - Fade In */
+        .profile {
+            animation: fadeIn 2s;
+            transition: transform 0.5s;
+        }
+
+        .profile:hover {
+            transform: scale(1.08);
+        }
+
+        /* Buttons */
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: blue;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            transform: rotate(3deg);
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+            width: 200px;
+        }
+
+        /* Result */
+        .result {
+            margin-top: 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Q2 Slide Animation */
+        .slide {
+            animation: slideIn 1s;
+        }
+
+        /* Q3 Bounce Animation */
+        .bounce {
+            animation: bounce 0.8s;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes bounce {
+            0% {
+                transform: translateY(0);
+            }
+
+            30% {
+                transform: translateY(-20px);
+            }
+
+            50% {
+                transform: translateY(0);
+            }
+
+            70% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>HTML, CSS & JavaScript</h1>
+
+    <div class="container">
+
+        <!-- Q1 PERSONAL PROFILE CARD -->
+        <div class="card profile">
+
+            <h2>Personal Profile</h2>
+
+            <p><b>Name:</b> Shivam Behera</p>
+
+            <p><b>Course:</b> MCA</p>
+
+            <p><b>College:</b> Alliance University</p>
+
+            <p><b>Email:</b> shivam@example.com</p>
+
+            <button>Contact Me</button>
+
+        </div>
+
+
+        <!-- Q2 SIMPLE CALCULATOR -->
+        <div class="card">
+
+            <h2>Simple Calculator</h2>
+
+            <input type="number"
+                   id="num1"
+                   placeholder="Enter first number">
+
+            <br>
+
+            <input type="number"
+                   id="num2"
+                   placeholder="Enter second number">
+
+            <br><br>
+
+            <button onclick="addNumbers()">Add</button>
+
+            <div id="calcResult" class="result"></div>
+
+        </div>
+
+
+        <!-- Q3 AGE CHECKER -->
+        <div class="card">
+
+            <h2>Age Checker</h2>
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter your name">
+
+            <br>
+
+            <input type="number"
+                   id="age"
+                   placeholder="Enter your age">
+
+            <br><br>
+
+            <button onclick="checkAge()">Check Age</button>
+
+            <div id="ageResult" class="result"></div>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        
+
+        function addNumbers() {
+
+            var n1 = Number(document.getElementById("num1").value);
+
+            var n2 = Number(document.getElementById("num2").value);
+
+            var sum = n1 + n2;
+
+            var result = document.getElementById("calcResult");
+
+            result.innerHTML = "Result = " + sum;
+
+            result.classList.remove("slide");
+
+            void result.offsetWidth;
+
+            result.classList.add("slide");
+        }
+
+
+        // Q3 - AGE CHECKER
+
+        function checkAge() {
+
+            var name = document.getElementById("name").value;
+
+            var age = Number(document.getElementById("age").value);
+
+            var result = document.getElementById("ageResult");
+
+            if (age >= 18) {
+
+                result.innerHTML =
+                    "Hello " + name + ", You are eligible. Age is 18 or above.";
+
+            } else {
+
+                result.innerHTML =
+                    "Hello " + name + ", You are not eligible. Age is below 18.";
+            }
+
+            result.classList.remove("bounce");
+
+            void result.offsetWidth;
+
+            result.classList.add("bounce");
+        }
+
+    </script>
+
+</body>
+</html>

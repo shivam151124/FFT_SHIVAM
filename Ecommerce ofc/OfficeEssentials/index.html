@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OfficeEssentials — quality stationery and office supplies for your everyday work.">
+  <title>OfficeEssentials | Work Smarter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announce">A better workday starts here <span>✦</span> Thoughtful essentials for every desk</div>
+  <header class="header">
+    <a class="logo" href="#" aria-label="OfficeEssentials home">
+      <span class="logo-mark">O<span>+</span></span>
+      <span>office<span class="logo-sub">essentials</span></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#why-us">Why us</a>
+    </nav>
+    <div class="head-act">
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find your essentials..." aria-label="Search products"></label>
+      <button class="icon-btn bag-btn" id="open-cart" aria-label="Open shopping cart">Bag <span id="cart-count">0</span></button>
+    </div>
+    <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-txt">
+        <div class="eyebrow"><span class="dot"></span> YOUR DESK, YOUR WAY</div>
+        <h1>Make room for<br><em>great ideas.</em></h1>
+        <p>Thoughtful office essentials designed to make your everyday work feel a little more inspiring.</p>
+        <div class="hero-btns">
+          <a class="btn btn-dark" href="#shop">Explore the collection <span>↗</span></a>
+          <a class="txt-link" href="#collections">Find your favourites <span>→</span></a>
+        </div>
+        <div class="proof"><div class="avatars"><span>✦</span><span>✎</span><span>✓</span></div><p><strong>Small things. Big difference.</strong><br>Made for your everyday flow.</p></div>
+      </div>
+      <div class="hero-img">
+        <div class="orbit orb-a"></div><div class="orbit orb-b"></div>
+        <div class="note note-a">ideas<br>live here <span>↗</span></div>
+        <div class="note note-b">MAKE IT<br>HAPPEN.</div>
+        <div class="desk">
+          <div class="paper"><span>MONDAY</span><strong>Plan it.<br>Do it.<br>Done.</strong><i>✦</i></div>
+          <div class="book"><div class="lines"></div><div class="book-tag">NOTES<br><small>VOL. 01</small></div></div>
+          <div class="pen pen-a"></div><div class="pen pen-b"></div>
+          <div class="cup"><div class="handle"></div><span>O+</span></div>
+          <div class="clip">⌁</div>
+        </div>
+        <div class="sticker">WORK<br>HAPPY <span>✳</span></div>
+      </div>
+      <div class="hero-foot"><span>01 / EVERYDAY OFFICE SUPPLIES</span><span>DESIGNED FOR YOUR DAILY DOSE OF DOING ↓</span></div>
+    </section>
+
+    <section class="trust" id="collections">
+      <div><span class="trust-ico">✳</span><span>Made for everyday work</span></div>
+      <div><span class="trust-ico">◇</span><span>Useful by design</span></div>
+      <div><span class="trust-ico">↗</span><span>Little things, big ideas</span></div>
+      <div><span class="trust-ico">♡</span><span>Your desk deserves better</span></div>
+    </section>
+
+    <section class="shop" id="shop">
+      <div class="sect-head">
+        <div><div class="eyebrow">THE GOOD STUFF</div><h2>Meet your new <em>desk mates.</em></h2></div>
+        <p>Useful things, lovely details, and a little more joy in every workday.</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All items <span>12</span></button>
+          <button class="filter" data-category="Writing">Writing</button>
+          <button class="filter" data-category="Paper">Paper goods</button>
+          <button class="filter" data-category="Files">Files & folders</button>
+          <button class="filter" data-category="Accessories">Desk accessories</button>
+        </div>
+        <label class="sort">Sort by <select id="sort-select"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name A–Z</option></select></label>
+      </div>
+      <div class="products" id="products" aria-live="polite"></div>
+      <div class="empty hidden" id="empty"><div>⌕</div><h3>No desk mates found.</h3><p>Try another search or category.</p><button class="btn btn-dark" id="reset-filters">Show all products</button></div>
+    </section>
+
+    <section class="feature" id="why-us">
+      <div class="feature-txt"><div class="eyebrow eyebrow-light">THE LITTLE DETAIL THAT MATTERS</div><h2>Good things come<br>in <em>just-right packs.</em></h2><p>From a handful of pens to a stack of paper, every product tells you exactly what's inside. No guessing. Just the good stuff.</p><a href="#shop" class="btn btn-light">Shop pack-ready essentials <span>↗</span></a></div>
+      <div class="feature-img"><div class="qty-card"><span class="qty-top">THE DETAILS</span><div class="qty-num">10<span>×</span></div><strong>pens in every pack</strong><p>Because the little things count.</p><div class="qty-mark">✳</div></div><div class="spark spark-a">✳</div><div class="spark spark-b">✦</div></div>
+    </section>
+
+    <section class="values">
+      <div class="eyebrow">A FEW GOOD REASONS</div><h2>Work stuff, <em>made better.</em></h2>
+      <div class="value-list">
+        <article><span class="value-ico ico-blue">✳</span><h3>Everyday useful</h3><p>Reliable essentials for notes, plans, paperwork and all the ideas in between.</p></article>
+        <article><span class="value-ico ico-yellow">◇</span><h3>Clear pack details</h3><p>Pack quantities are easy to spot, so you know exactly what you're bringing home.</p></article>
+        <article><span class="value-ico ico-pink">♡</span><h3>A happier workspace</h3><p>Simple, colourful finds to help make your desk a place you enjoy being.</p></article>
+      </div>
+    </section>
+
+    <section class="news">
+      <div><div class="eyebrow">A NOTE FROM OUR DESK</div><h2>Good ideas start <em>with a hello.</em></h2><p>Get occasional desk inspiration and updates from OfficeEssentials.</p></div>
+      <form id="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button class="btn btn-dark" type="submit">Count me in ↗</button><small id="newsletter-message">No clutter. Just the good stuff.</small></form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#"><span class="logo-mark">O<span>+</span></span><span>office<span class="logo-sub">essentials</span></span></a>
+    <p>Everyday supplies for ideas that go places.</p>
+    <div class="foot-links"><a href="#shop">Shop all</a><a href="#why-us">Our promise</a><span>© 2026 OfficeEssentials</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head"><div><span class="eyebrow">YOUR LITTLE HAUL</span><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button class="close" id="close-cart" aria-label="Close cart">×</button></div>
+    <div class="cart-list" id="cart-list"></div>
+    <div class="cart-empty" id="cart-empty"><div>♡</div><h3>Your bag is taking a breather.</h3><p>Add something lovely for your desk.</p><button class="btn btn-dark" id="continue-shopping">Explore products</button></div>
+    <div class="cart-foot" id="cart-foot"><div class="subtotal"><span>Subtotal</span><strong id="cart-total">₹0.00</strong></div><p>Demo store — no payment will be collected.</p><button class="btn btn-dark checkout" id="checkout">Continue to checkout <span>↗</span></button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
