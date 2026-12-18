@@ -1,0 +1,55 @@
+.counter-container {
+  width: min(100% - 32px, 420px);
+  margin: auto;
+  padding: 32px;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  border: 1px solid #dbe3f0;
+  border-radius: 20px;
+  box-shadow: 0 16px 36px rgba(33, 64, 112, 0.14);
+}
+
+.counter-container h1 {
+  margin: 0 0 8px;
+  color: #172b4d;
+  font-size: 2rem;
+}
+
+.counter-value {
+  margin-bottom: 24px;
+  color: #2563eb;
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.counter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.counter-actions button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.counter-actions button:hover {
+  background: #1d4ed8;
+}
+
+.counter-actions .zero-button {
+  background: #64748b;
+}
+
+.counter-actions .zero-button:hover {
+  background: #475569;
+}

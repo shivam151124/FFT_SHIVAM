@@ -4,7 +4,7 @@
 const http = require("http");
 const fs = require("fs");
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const API_KEY = "769d852017655a3afc812bf5b9137f84";
 
 const browserJS = `
@@ -101,6 +101,21 @@ const server = http.createServer(function(req, res) {
                 res.end("CSS file not found");
             } else {
                 res.writeHead(200, {"Content-Type": "text/css"});
+                res.end(data);
+            }
+        });
+    }
+
+    else if (url.pathname === "/favicon.svg") {
+        fs.readFile("favicon.svg", function(err, data) {
+            if (err) {
+                res.writeHead(404);
+                res.end("Favicon not found");
+            } else {
+                res.writeHead(200, {
+                    "Content-Type": "image/svg+xml",
+                    "Cache-Control": "no-cache"
+                });
                 res.end(data);
             }
         });

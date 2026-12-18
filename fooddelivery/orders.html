@@ -1,12 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders | QuickBite</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
-    <h1>order page</h1>
-    
+<body data-page="orders">
+  <header class="header">
+    <a class="brand" href="/"><span>Q</span>QuickBite</a>
+    <nav class="nav"><a href="/">Home</a><a href="/#menu">Menu</a><a class="active" href="/orders">My Orders</a></nav>
+    <a class="cart-pill" href="/cart"><span>Cart</span><b id="cartCount">0</b></a>
+  </header>
+  <main class="page-shell">
+    <div class="page-title"><span class="eyebrow">Fresh on the way</span><h1>My orders</h1><p>Keep an eye on your latest QuickBite deliveries.</p></div>
+    <div id="ordersList" class="orders-list"><div class="loading">Loading your orders…</div></div>
+  </main>
+  <footer><a class="brand footer-brand" href="/"><span>Q</span>QuickBite</a><p>Good food. Good mood. Delivered.</p><span>© 2026 QuickBite</span></footer>
+  <script src="/app.js"></script>
 </body>
 </html>

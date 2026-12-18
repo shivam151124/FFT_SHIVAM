@@ -1,12 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | QuickBite</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
-    <h1>cart page</h1>
-    
+<body data-page="cart">
+  <header class="header">
+    <a class="brand" href="/"><span>Q</span>QuickBite</a>
+    <nav class="nav"><a href="/">Home</a><a href="/#menu">Menu</a><a href="/orders">My Orders</a></nav>
+    <a class="cart-pill" href="/cart"><span>Cart</span><b id="cartCount">0</b></a>
+  </header>
+  <main class="page-shell">
+    <div class="page-title"><span class="eyebrow">Almost there</span><h1>Your cart</h1><p>Review your order and add your delivery details.</p></div>
+    <div class="cart-layout">
+      <section>
+        <div id="cartItems" class="cart-items"></div>
+        <div id="emptyCart" class="empty-cart" hidden><div>🛒</div><h2>Your cart is empty</h2><p>Add a few delicious dishes to get started.</p><a class="button primary" href="/#menu">Browse menu</a></div>
+      </section>
+      <aside class="checkout-card">
+        <h2>Order summary</h2>
+        <div class="summary-row"><span>Subtotal</span><b id="subtotal">₹0</b></div>
+        <div class="summary-row"><span>Delivery</span><b id="delivery">₹0</b></div>
+        <div class="summary-row total"><span>Total</span><b id="total">₹0</b></div>
+        <form id="checkoutForm">
+          <label for="customerName">Your name</label>
+          <input id="customerName" name="name" required placeholder="e.g. Aarav Sharma">
+          <label for="customerAddress">Delivery address</label>
+          <textarea id="customerAddress" name="address" required rows="3" placeholder="House, street, area..."></textarea>
+          <button class="button primary checkout-button" type="submit">Place order <span>→</span></button>
+          <p class="form-message" id="formMessage" role="alert"></p>
+        </form>
+      </aside>
+    </div>
+  </main>
+  <footer><a class="brand footer-brand" href="/"><span>Q</span>QuickBite</a><p>Good food. Good mood. Delivered.</p><span>© 2026 QuickBite</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
 </body>
 </html>

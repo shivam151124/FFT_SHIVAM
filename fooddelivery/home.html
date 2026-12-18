@@ -1,12 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QuickBite - delicious meals delivered to your door.">
+  <title>QuickBite | Food Delivery</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
-    <h1>home page</h1>
-    
+<body data-page="home">
+  <header class="header">
+    <a class="brand" href="/" aria-label="QuickBite home"><span>Q</span>QuickBite</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="/">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="/orders">My Orders</a>
+    </nav>
+    <a class="cart-pill" href="/cart" aria-label="View cart">
+      <span>Cart</span><b id="cartCount">0</b>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Fast. Fresh. Delicious.</span>
+        <h1>Good food,<br><em>right at your door.</em></h1>
+        <p>Explore local favorites and get your cravings delivered hot and fresh in minutes.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#menu">Explore menu <span>→</span></a>
+          <a class="button text" href="/orders">Track an order</a>
+        </div>
+        <div class="trust-row">
+          <div><strong>30 min</strong><span>Average delivery</span></div>
+          <div><strong>4.9 ★</strong><span>Happy customers</span></div>
+          <div><strong>100+</strong><span>Local dishes</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-glow"></div>
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85" alt="Fresh pizza with basil">
+        <div class="floating-card delivery"><span>⚡</span><div><b>Fast delivery</b><small>Hot & fresh</small></div></div>
+        <div class="floating-card rating"><span>★</span><div><b>4.9 rating</b><small>From 2k+ reviews</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow">Made for you</span><h2>What are you craving?</h2></div>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search dishes..." aria-label="Search dishes"></label>
+      </div>
+      <div class="category-row" id="categoryRow" aria-label="Food categories"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No dishes found. Try another search.</p>
+    </section>
+
+    <section class="promo">
+      <div><span class="eyebrow light">Hungry already?</span><h2>First order,<br>on us.</h2><p>Get free delivery on your first order with code <b>FIRSTBITE</b>.</p></div>
+      <a class="button light-button" href="#menu">Order now →</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="/"><span>Q</span>QuickBite</a><p>Good food. Good mood. Delivered.</p><span>© 2026 QuickBite</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
 </body>
 </html>
